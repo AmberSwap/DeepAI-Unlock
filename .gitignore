@@ -1,0 +1,13 @@
+.build/
+dist/
+__pycache__/
+.venv/
+config.json
+state.json
+shim-state.json
+*.log
+*.spec
+node_modules/
+
+*.key
+traffic.json

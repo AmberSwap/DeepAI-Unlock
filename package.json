@@ -1,0 +1,7 @@
+{
+  "name": "deepai-unlock",
+  "version": "1.4.2",
+  "private": true,
+  "scripts": { "test": "node --test bridge.test.js protocols.test.js" },
+  "dependencies": { "socks": "2.8.11" }
+}
